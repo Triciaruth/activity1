@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Furvana</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #000;
+            text-align: center;
+        }
+        header {
+            background: #945339;
+            color: #fff;
+            padding: 1rem 2rem;
+        }
+        header h1, header p {
+            margin: 0.2rem 0;
+        }
+        nav {
+            margin-top: 1rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffd580; /* gold highlight on hover */
+        }
+        main {
+            flex: 1;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* vertical center */
+            align-items: center;     /* horizontal center */
+            text-align: center;
+        }
+        main p {
+            max-width: 700px;
+            line-height: 1.6;
+        }
+        footer {
+            background: #000;
+            color: #fff;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Furvana</h1>
+        <p>Where Every Pup Looks Paw-some</p>
+        <nav>
+            <ul>
+                <li><a href="/">Homepage</a></li>
+                <li><a href="/services">Service Page</a></li>
+                <li><a href="/booking">Booking System</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Mission</h2>
+        <p>
+            At Furvana, we provide dog grooming services that
+            bring out every pet’s best look — clean, stylish, and
+            full of love. We aim to create a safe and
+            comfortable space where every dog feels cared for
+            and every owner feels at ease.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; {{ "now"|date("Y") }} Furvana. All rights reserved.</p>
+    </footer>
+</body>
+</html>
